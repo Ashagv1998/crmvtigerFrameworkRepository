@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="region" value="CreateOrganizationTest"></parameter>
+  <parameter name="region" value="CreateOrganizationWithPhoneTest"></parameter>
+  <parameter name="region" value="CreateOrgWithIndustriesTest"></parameter>
+    <classes>
+      <class name="com.comcast.crm.organizationtest.CreateOrganizationTest"/>
+      <class name="com.comcast.crm.organizationtest.CreateOrganizationWithPhoneTest"/>
+      <class name="com.comcast.crm.organizationtest.CreateOrgWithIndustriesTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
